@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bird Isle: escolha o seu pássaro e saia voando</title>
+  <meta name="description" content="Jogo de aventura em voxel com pássaros, ilhas, pesca e barco. Grátis para Windows e no navegador do celular.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self'; connect-src 'self' https://jdksltwgedhyywzqpvmi.supabase.co; form-action 'none'; base-uri 'none'">
+  <meta name="theme-color" content="#0a1a38">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bird Isle">
+  <meta property="og:description" content="Escolha o seu pássaro, saia voando e acenda o farol.">
+  <meta property="og:image" content="https://falcon-gg.github.io/img/capa.jpg">
+  <link rel="icon" href="img/icone.png">
+  <link rel="preload" href="fontes/PixelifySans.ttf" as="font" type="font/ttf" crossorigin>
+  <script src="js.js"></script>
+  <link rel="stylesheet" href="estilo.css?v=59e62d2d">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo" id="topo">
+  <a class="marca" href="#filme"><img src="img/icone.png" alt="" width="34" height="34">Bird Isle</a>
+  <nav aria-label="Seções">
+    <a href="#ilhas">Ilhas</a>
+    <a href="#passaros">Pássaros</a>
+    <a href="#gift-cards">Gift cards</a>
+  </nav>
+  <a class="botao botao--p" href="#baixar">Baixar</a>
+</header>
+
+<main id="conteudo">
+<section class="palco" id="filme" aria-label="Um voo pela Ilha Brasil, do amanhecer até o farol à noite">
+  <div class="palco__fixo">
+    <canvas class="filme" aria-hidden="true"></canvas>
+    <div class="filme__sombra" aria-hidden="true"></div>
+    <div class="abre" data-cena>
+      <h1>Bird Isle</h1>
+      <p>Escolha o seu pássaro, saia voando e descubra 19 ilhas no meio do mar.</p>
+      <div class="acoes">
+        <a class="botao" href="https://github.com/falcon-gg/bird-isle-launcher/releases/latest/download/BirdIsleLauncher.exe" data-baixar>Baixar para Windows</a>
+        <a class="botao botao--vazio" href="https://falcon-gg.github.io/birdisle/">Jogar no navegador</a>
+      </div>
+    </div>
+    <div class="cena cena--dir" data-cena>
+      <h2>Pilote o seu barco</h2>
+      <p>Suba a vela, segure o timão e leve quem quiser a bordo até a próxima ilha.</p>
+    </div>
+    <div class="cena cena--esq" data-cena>
+      <h2>Pesque e construa</h2>
+      <p>São 39 peixes para achar. Com madeira e pedra você ergue cabana, píer, rede e fogueira.</p>
+    </div>
+    <div class="cena cena--esq cena--farol" data-cena>
+      <h2>Acenda o farol</h2>
+      <p>Uma tempestade quebrou a lente em três pedaços e espalhou os seus amigos. Encontre todos e traga a luz de volta.</p>
+    </div>
+    <p class="role" aria-hidden="true">Role para voar</p>
+    <div class="filme__fim" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section class="juntos">
+  <div class="juntos__texto">
+    <h2 data-reveal>A história fica melhor com os amigos</h2>
+    <p data-reveal style="--i:1">Crie uma sala, passe o código e jogue "A Luz do Farol" em grupo. Vocês procuram os pedaços da lente juntos, dividem o barco e conversam por voz enquanto voam.</p>
+    <p data-reveal style="--i:2">Quem está no computador e quem está no celular entra na mesma sala.</p>
+  </div>
+  <figure data-reveal><img src="img/amigos.webp" width="1060" height="620" loading="lazy" decoding="async" alt="Uma calopsita e uma arara a bordo do barco, com o farol da Ilha Brasil ao fundo."></figure>
+</section>
+
+<section class="palco" id="ilhas" aria-labelledby="ilhas-t">
+  <div class="palco__fixo trilho">
+    <div class="trilho__intro">
+      <h2 id="ilhas-t">Quatro climas, dezenove ilhas</h2>
+      <p>Você começa na floresta. As outras regiões aparecem no mapa conforme a sua jornada avança.</p>
+      <div class="barra" aria-hidden="true"><span></span></div>
+    </div>
+    <ol class="trilho__fila">
+      <li><div class="quadro"><img src="img/ilha-floresta.webp" width="1280" height="960" loading="lazy" decoding="async" alt="Ilha em forma de meia-lua coberta de palmeiras, com um farol na ponta."></div><h3>Floresta</h3><p>Praia, lagoa e mata fechada. É a sua primeira casa.</p></li>
+      <li><div class="quadro"><img src="img/ilha-sol.webp" width="1280" height="960" loading="lazy" decoding="async" alt="Ilha de areia com cactos, palmeiras e pedras vermelhas."></div><h3>Deserto</h3><p>Areia quente, cactos e lagoas escondidas entre as pedras.</p></li>
+      <li><div class="quadro"><img src="img/ilha-outono.webp" width="1280" height="960" loading="lazy" decoding="async" alt="Ilha com árvores vermelhas e alaranjadas no fim da tarde."></div><h3>Outono</h3><p>Copas vermelhas e tardes compridas, boas para acender a fogueira.</p></li>
+      <li><div class="quadro"><img src="img/ilha-gelo.webp" width="1280" height="960" loading="lazy" decoding="async" alt="Ilha coberta de neve com pinheiros e blocos de gelo azul."></div><h3>Gelo</h3><p>Neve, pinheiros e cristais azuis. A coruja branca foi vista por aqui.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="passaros" id="passaros" aria-labelledby="pas-t">
+  <div class="degraus" aria-hidden="true"></div>
+  <div class="passaros__grade">
+    <div class="passaros__texto">
+      <h2 id="pas-t" data-reveal>Quem você vai ser?</h2>
+      <p data-reveal style="--i:1">Sete espécies e 19 plumagens, todas liberadas desde o primeiro voo.</p>
+      <div class="especies" role="radiogroup" aria-label="Espécie"></div>
+    </div>
+    <div class="vitrine">
+      <img class="vitrine__ave" src="img/ave-t1-calopsita.webp" width="420" height="520" alt="Calopsita clássica">
+      <div class="vitrine__chao" aria-hidden="true"></div>
+      <p class="vitrine__nome" aria-live="polite">Calopsita clássica</p>
+      <div class="plumas" role="radiogroup" aria-label="Plumagem"></div>
+    </div>
+  </div>
+</section>
+
+<section class="gift" id="gift-cards" aria-labelledby="gift-t">
+  <div class="gift__abre">
+    <h2 id="gift-t" data-reveal>Dê gemas de presente</h2>
+    <p data-reveal style="--i:1">Escolha um gift card, pague com Pix ou cartão e receba o código por e-mail. As gemas compram chapéus, capas e óculos para o seu pássaro. Nada que se compra dá vantagem no jogo.</p>
+  </div>
+  <form class="compra" novalidate>
+    <fieldset class="cartoes">
+      <legend>Escolha o valor</legend>
+      <div class="cartoes__fila"></div>
+    </fieldset>
+    <div class="caixa">
+      <div class="caixa__resumo"><span class="caixa__gemas"></span><strong class="caixa__preco"></strong></div>
+      <label for="email">E-mail que vai receber o código</label>
+      <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="120" placeholder="nome@exemplo.com" aria-describedby="aviso">
+      <button class="botao" type="submit" disabled>Vendas abrem em breve</button>
+      <p class="caixa__aviso" id="aviso" role="status">A compra ainda não abriu. Enquanto isso, você ganha 10 gemas grátis por dia entrando no jogo.</p>
+      <p class="caixa__nota">Menor de 18 anos? Peça para um responsável fazer a compra.</p>
+    </div>
+  </form>
+  <div class="depois">
+    <h3>Como usar o código</h3>
+    <ol>
+      <li>Abra o Bird Isle e entre na sua conta.</li>
+      <li>Abra a Loja e desça até "Resgatar código".</li>
+      <li>Digite o código do e-mail. As gemas entram na hora.</li>
+    </ol>
+    <div class="duvidas">
+      <details><summary>O código não chegou. E agora?</summary><p>Olhe a caixa de spam e a aba de promoções. O e-mail sai assim que o pagamento é confirmado: no Pix costuma ser na hora, no cartão pode levar alguns minutos.</p></details>
+      <details><summary>Posso mandar para outra pessoa?</summary><p>Pode. Coloque o e-mail dela na compra ou repasse o código. Ele vale uma vez só, na conta de quem digitar primeiro.</p></details>
+      <details><summary>Onde eu digito os dados do cartão?</summary><p>Na página do PagBank, que abre quando você toca em comprar. O site do Bird Isle não vê nem guarda os dados do seu cartão.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="baixar" id="baixar" aria-labelledby="bai-t">
+  <figure data-reveal><img src="img/launcher.webp" width="1100" height="620" loading="lazy" decoding="async" alt="Launcher do Bird Isle, com o barco navegando ao pôr do sol e o botão Jogar."></figure>
+  <div class="baixar__texto">
+    <h2 id="bai-t" data-reveal>Pronto para decolar</h2>
+    <p data-reveal style="--i:1">O launcher tem 5 MB. Ele instala o jogo, confere cada arquivo e baixa as novidades sozinho. É grátis.</p>
+    <div class="acoes" data-reveal style="--i:2">
+      <a class="botao" href="https://github.com/falcon-gg/bird-isle-launcher/releases/latest/download/BirdIsleLauncher.exe" data-baixar>Baixar para Windows</a>
+      <a class="botao botao--vazio" href="https://falcon-gg.github.io/birdisle/">Jogar no navegador</a>
+    </div>
+    <dl data-reveal style="--i:3">
+      <div><dt>Computador</dt><dd>Windows 10 ou 11, com 600 MB livres</dd></div>
+      <div><dt>Celular</dt><dd>iPhone e Android, direto no navegador</dd></div>
+    </dl>
+    <p class="nota" data-reveal style="--i:4">O Windows pode avisar que não conhece o aplicativo. Nesse caso, toque em "Mais informações" e depois em "Executar assim mesmo".</p>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <p class="rodape__marca" aria-hidden="true">Bird Isle</p>
+  <div class="rodape__linha">
+    <p>Feito no Brasil, com pássaros daqui.</p>
+    <ul>
+      <li><a href="https://github.com/falcon-gg/bird-isle-releases/releases">Novidades de cada versão</a></li>
+      <li><a href="#gift-cards">Gift cards</a></li>
+      <li><a href="#filme">Voltar ao topo</a></li>
+    </ul>
+  </div>
+</footer>
+<script type="module" src="site.js?v=4896c85c"></script>
+</body>
+</html>
