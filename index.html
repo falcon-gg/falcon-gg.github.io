@@ -14,7 +14,7 @@
   <link rel="icon" href="img/icone.png">
   <link rel="preload" href="fontes/PixelifySans.ttf" as="font" type="font/ttf" crossorigin>
   <script src="js.js"></script>
-  <link rel="stylesheet" href="estilo.css?v=3d7fa04f">
+  <link rel="stylesheet" href="estilo.css?v=8b299c20">
 </head>
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -58,11 +58,22 @@
   </div>
 </section>
 
+<!-- só aparece na época do Natal do jogo (ehNatal em src/site.js); escondida, a foto nem é baixada -->
+<section class="juntos natal" id="natal" aria-labelledby="natal-t" hidden>
+  <figure data-reveal><img src="img/natal.webp" srcset="img/natal-m.webp 760w, img/natal.webp 1200w" sizes="(max-width: 767px) 92vw, 54vw" width="1200" height="860" loading="lazy" decoding="async" alt="Pinheiro com luzes coloridas e estrela acesa à noite, com oito presentes no pé, neve caindo e dois pássaros na frente."></figure>
+  <div class="juntos__texto">
+    <h2 id="natal-t" data-reveal>Natal na Ilha Brasil</h2>
+    <p data-reveal style="--i:1">Oito presentes estão espalhados pela ilha até 6 de janeiro. Cada um que você acha acende uma cor da árvore. Com os oito, a estrela acende e começa a nevar.</p>
+    <p data-reveal style="--i:2">Na sala, o presente que um amigo acha vale para todos.</p>
+  </div>
+</section>
+
 <section class="juntos">
   <div class="juntos__texto">
     <h2 data-reveal>A história fica melhor com os amigos</h2>
-    <p data-reveal style="--i:1">Crie uma sala, passe o código e jogue "A Luz do Farol" em grupo. Vocês procuram os pedaços da lente juntos, dividem o barco e conversam por voz enquanto voam.</p>
-    <p data-reveal style="--i:2">Quem está no computador e quem está no celular entra na mesma sala.</p>
+    <p data-reveal style="--i:1">Crie uma sala, mande o convite e jogue "A Luz do Farol" em grupo. Vocês procuram os pedaços da lente juntos, conversam por voz enquanto voam e veem os golfinhos pularem ao lado do barco.</p>
+    <p data-reveal style="--i:2">Quando alguém termina a tarefa de um pássaro, todos ganham o coração. Dividam os pássaros para abrir a próxima ilha mais rápido.</p>
+    <p data-reveal style="--i:3">Computador e celular entram na mesma sala. No celular, basta tocar no link do convite. E se a internet cair, o jogo volta para a sala sozinho.</p>
   </div>
   <figure data-reveal><img src="img/amigos.webp" width="1060" height="620" loading="lazy" decoding="async" alt="Uma calopsita e uma arara a bordo do barco, com o farol da Ilha Brasil ao fundo."></figure>
 </section>
@@ -85,7 +96,7 @@
 
 <section class="faz" id="aventuras" aria-labelledby="faz-t">
   <h2 id="faz-t" data-reveal>Voe atrás de medalhas e tesouros</h2>
-  <p class="faz__intro" data-reveal style="--i:1">O diário guarda 12 conquistas, do primeiro pulo no trampolim ao mergulho mais rápido.</p>
+  <p class="faz__intro" data-reveal style="--i:1">Todo dia o diário traz três metas novas, iguais para você e seus amigos. Ele também guarda 12 conquistas, do primeiro pulo no trampolim ao mergulho mais rápido.</p>
   <ul class="faz__grade">
     <li class="faz__g" data-reveal style="--i:0"><div class="quadro"><img src="img/faz-argolas.webp" srcset="img/faz-argolas-m.webp 760w, img/faz-argolas.webp 1280w" sizes="(max-width: 767px) 92vw, 54vw" width="1280" height="900" loading="lazy" decoding="async" alt="Calopsita voando para dentro de uma argola de blocos amarelos e brancos, com outra argola logo depois."></div><h3>Voo das argolas</h3><p>Cada ilha tem um percurso contra o relógio. Ganhe bronze, prata ou ouro, vença o fantasma do seu melhor tempo ou chame os amigos para largar junto.</p></li>
     <li class="faz__p" data-reveal style="--i:1"><div class="quadro"><img src="img/faz-vento.webp" srcset="img/faz-vento-m.webp 760w, img/faz-vento.webp 1120w" sizes="(max-width: 767px) 92vw, 54vw" width="1120" height="800" loading="lazy" decoding="async" alt="Ave azul e amarela entrando no portal de uma corrente de vento, com uma ilha no horizonte."></div><h3>Correntes de vento</h3><p>Entre no portal de blocos e o vento leva você até outra ilha em menos de meio minuto.</p></li>
@@ -101,7 +112,7 @@
   <div class="passaros__grade">
     <div class="passaros__texto">
       <h2 id="pas-t" data-reveal>Quem você vai ser?</h2>
-      <p data-reveal style="--i:1">Sete espécies e 19 plumagens, todas liberadas desde o primeiro voo. Cada espécie voa do seu jeito, e os moradores das ilhas reparam no que você pesca e constrói.</p>
+      <p data-reveal style="--i:1">Sete espécies e 19 plumagens, todas liberadas desde o primeiro voo. Cada espécie voa do seu jeito. Os moradores das ilhas também são diferentes: um pede uma foto, outro uma corrida contra o tempo, outro uma volta na ilha sem pousar.</p>
       <div class="especies" role="radiogroup" aria-label="Espécie"></div>
     </div>
     <div class="vitrine">
@@ -177,6 +188,6 @@
     </ul>
   </div>
 </footer>
-<script type="module" src="site.js?v=5ed4acad"></script>
+<script type="module" src="site.js?v=061ca5c7"></script>
 </body>
 </html>
