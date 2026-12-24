@@ -75,6 +75,18 @@ a { color: inherit; }
 
 /* pássaros: areia da praia, com a borda em degraus como no jogo */
 .passaros { position: relative; margin-top: 5rem; background: var(--areia); color: var(--madeira); padding: clamp(4rem, 8vw, 7rem) var(--lado) clamp(4rem, 8vw, 7rem); }
+.faz { padding: clamp(3rem, 7vw, 6rem) var(--lado) clamp(8rem, 13vw, 12rem); }
+.faz h2 { max-width: 15em; }
+.faz__intro { margin-top: 1.1rem; max-width: 34em; }
+.faz__grade { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(2.2rem, 4vw, 3.6rem) 1.75rem; margin-top: clamp(2rem, 4vw, 3.4rem); padding: 0; list-style: none; }
+.faz__g { grid-column: span 7; }
+.faz__p { grid-column: span 5; }
+.faz .quadro { height: clamp(16rem, 31vw, 32rem); aspect-ratio: auto; }
+.faz .quadro img { width: 100%; height: 100%; object-fit: cover; transform: none; }
+.faz img[src*="madeira"] { object-position: 0 50%; }
+.faz img[src*="tesouro"] { object-position: 72% 50%; }
+.faz h3 { margin-top: 1.1rem; }
+.faz li p { margin-top: .35rem; max-width: 34em; }
 .degraus { position: absolute; left: 0; right: 0; bottom: 100%; height: 48px; margin-bottom: -1px; background: var(--areia); clip-path: polygon(0 100%, 0 33%, 9% 33%, 9% 0, 22% 0, 22% 33%, 34% 33%, 34% 66%, 47% 66%, 47% 33%, 58% 33%, 58% 66%, 70% 66%, 70% 33%, 81% 33%, 81% 0, 92% 0, 92% 33%, 100% 33%, 100% 100%); }
 .passaros__grade { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; }
 .passaros__texto > p { margin-top: 1.1rem; max-width: 30em; }
@@ -88,6 +100,7 @@ a { color: inherit; }
 @keyframes pousa { from { transform: translateY(-26px) scale(.96); } }
 .vitrine__chao { width: min(19rem, 70%); height: 30px; margin: -40px auto 0; background: #7fae3a; box-shadow: 0 14px 0 #5c8a2a, 0 40px 0 #a07544; clip-path: polygon(8% 0, 92% 0, 92% 22%, 100% 22%, 100% 240%, 0 240%, 0 22%, 8% 22%); }
 .vitrine__nome { margin-top: 3.6rem; font: 900 1.5rem/1.1 var(--texto); }
+.vitrine__voo { margin-top: .5rem; }
 .plumas { display: flex; justify-content: center; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; min-height: 48px; }
 .pluma { min-height: 44px; padding: .3rem 1rem; border: 2px solid rgb(59 39 22 / .3); border-radius: 10px; background: none; color: inherit; font: 700 1rem/1.2 var(--texto); cursor: pointer; }
 .pluma[aria-checked="true"] { border-color: var(--madeira); background: var(--madeira); color: var(--creme); }
@@ -168,6 +181,8 @@ details p { padding: 0 1rem 1.2rem 0; max-width: 40em; }
   .abre p { margin: 1.1rem 0; }
   .abre .botao, .baixar .botao { flex: 1 1 100%; }
   .cena { bottom: max(1.2rem, env(safe-area-inset-bottom)); left: 1.15rem; right: 1.15rem; width: auto; padding: 1.25rem 1.3rem 1.45rem; }
+  .faz__g, .faz__p { grid-column: 1 / -1; }
+  .faz .quadro { height: auto; aspect-ratio: 4 / 3; }
   .juntos, .passaros__grade, .baixar, .depois { grid-template-columns: minmax(0, 1fr); }
   .trilho { flex-direction: column; align-items: stretch; justify-content: center; padding-top: 4rem; }
   .trilho__intro { width: auto; padding: 0 var(--lado); }

@@ -14,7 +14,7 @@
   <link rel="icon" href="img/icone.png">
   <link rel="preload" href="fontes/PixelifySans.ttf" as="font" type="font/ttf" crossorigin>
   <script src="js.js"></script>
-  <link rel="stylesheet" href="estilo.css?v=153ec5e7">
+  <link rel="stylesheet" href="estilo.css?v=3d7fa04f">
 </head>
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -35,7 +35,7 @@
     <div class="filme__sombra" aria-hidden="true"></div>
     <div class="abre" data-cena>
       <h1>Bird Isle</h1>
-      <p>Escolha o seu pássaro, saia voando e descubra 19 ilhas no meio do mar.</p>
+      <p>Escolha o seu pássaro, saia voando e descubra 20 ilhas no meio do mar.</p>
       <div class="acoes">
         <a class="botao" href="https://github.com/falcon-gg/bird-isle-launcher/releases/latest/download/BirdIsleLauncher.exe" data-baixar>Baixar para Windows</a>
         <a class="botao botao--vazio" href="https://falcon-gg.github.io/birdisle/">Jogar no navegador</a>
@@ -47,7 +47,7 @@
     </div>
     <div class="cena cena--esq" data-cena>
       <h2>Pesque e construa</h2>
-      <p>São 39 peixes para achar. Com madeira e pedra você ergue cabana, píer, rede e fogueira.</p>
+      <p>São 54 peixes para achar. Com madeira e pedra você ergue cabana, píer, rede e fogueira.</p>
     </div>
     <div class="cena cena--esq cena--farol" data-cena>
       <h2>Acenda o farol</h2>
@@ -70,17 +70,30 @@
 <section class="palco" id="ilhas" aria-labelledby="ilhas-t">
   <div class="palco__fixo trilho">
     <div class="trilho__intro">
-      <h2 id="ilhas-t">Quatro climas, dezenove ilhas</h2>
+      <h2 id="ilhas-t">Quatro climas, vinte ilhas</h2>
       <p>Você começa na floresta. As outras regiões aparecem no mapa conforme a sua jornada avança.</p>
       <div class="barra" aria-hidden="true"><span></span></div>
     </div>
     <ol class="trilho__fila">
-      <li><div class="quadro"><img src="img/ilha-floresta.webp" srcset="img/ilha-floresta-m.webp 760w, img/ilha-floresta.webp 1280w" sizes="(max-width: 767px) 78vw, 58vw" width="1280" height="960" loading="lazy" decoding="async" alt="Ilha em forma de meia-lua coberta de palmeiras, com um farol na ponta."></div><h3>Floresta</h3><p>Praia, lagoa e mata fechada. É a sua primeira casa.</p></li>
-      <li><div class="quadro"><img src="img/ilha-sol.webp" srcset="img/ilha-sol-m.webp 760w, img/ilha-sol.webp 1280w" sizes="(max-width: 767px) 78vw, 58vw" width="1280" height="960" loading="lazy" decoding="async" alt="Ilha de areia com cactos, palmeiras e pedras vermelhas."></div><h3>Deserto</h3><p>Areia quente, cactos e lagoas escondidas entre as pedras.</p></li>
+      <li><div class="quadro"><img src="img/ilha-floresta.webp" srcset="img/ilha-floresta-m.webp 760w, img/ilha-floresta.webp 1280w" sizes="(max-width: 767px) 78vw, 58vw" width="1280" height="960" loading="lazy" decoding="async" alt="Ilha comprida coberta de árvores, com praia, píer e um laguinho no meio da mata."></div><h3>Floresta</h3><p>Praia, lagoa e mata fechada. É a sua primeira casa.</p></li>
+      <li><div class="quadro"><img src="img/ilha-sol.webp" srcset="img/ilha-sol-m.webp 760w, img/ilha-sol.webp 1280w" sizes="(max-width: 767px) 78vw, 58vw" width="1280" height="960" loading="lazy" decoding="async" alt="Ilha de areia com cactos, palmeiras, pedras vermelhas e um laguinho no centro."></div><h3>Deserto</h3><p>Areia quente, cactos e lagoas escondidas entre as pedras.</p></li>
       <li><div class="quadro"><img src="img/ilha-outono.webp" srcset="img/ilha-outono-m.webp 760w, img/ilha-outono.webp 1280w" sizes="(max-width: 767px) 78vw, 58vw" width="1280" height="960" loading="lazy" decoding="async" alt="Ilha com árvores vermelhas e alaranjadas no fim da tarde."></div><h3>Outono</h3><p>Copas vermelhas e tardes compridas, boas para acender a fogueira.</p></li>
       <li><div class="quadro"><img src="img/ilha-gelo.webp" srcset="img/ilha-gelo-m.webp 760w, img/ilha-gelo.webp 1280w" sizes="(max-width: 767px) 78vw, 58vw" width="1280" height="960" loading="lazy" decoding="async" alt="Ilha coberta de neve com pinheiros e blocos de gelo azul."></div><h3>Gelo</h3><p>Neve, pinheiros e cristais azuis. A coruja branca foi vista por aqui.</p></li>
     </ol>
   </div>
+</section>
+
+<section class="faz" id="aventuras" aria-labelledby="faz-t">
+  <h2 id="faz-t" data-reveal>Voe atrás de medalhas e tesouros</h2>
+  <p class="faz__intro" data-reveal style="--i:1">O diário guarda 12 conquistas, do primeiro pulo no trampolim ao mergulho mais rápido.</p>
+  <ul class="faz__grade">
+    <li class="faz__g" data-reveal style="--i:0"><div class="quadro"><img src="img/faz-argolas.webp" srcset="img/faz-argolas-m.webp 760w, img/faz-argolas.webp 1280w" sizes="(max-width: 767px) 92vw, 54vw" width="1280" height="900" loading="lazy" decoding="async" alt="Calopsita voando para dentro de uma argola de blocos amarelos e brancos, com outra argola logo depois."></div><h3>Voo das argolas</h3><p>Cada ilha tem um percurso contra o relógio. Ganhe bronze, prata ou ouro, vença o fantasma do seu melhor tempo ou chame os amigos para largar junto.</p></li>
+    <li class="faz__p" data-reveal style="--i:1"><div class="quadro"><img src="img/faz-vento.webp" srcset="img/faz-vento-m.webp 760w, img/faz-vento.webp 1120w" sizes="(max-width: 767px) 92vw, 54vw" width="1120" height="800" loading="lazy" decoding="async" alt="Ave azul e amarela entrando no portal de uma corrente de vento, com uma ilha no horizonte."></div><h3>Correntes de vento</h3><p>Entre no portal de blocos e o vento leva você até outra ilha em menos de meio minuto.</p></li>
+    <li class="faz__p" data-reveal style="--i:0"><div class="quadro"><img src="img/faz-tesouro.webp" srcset="img/faz-tesouro-m.webp 760w, img/faz-tesouro.webp 1008w" sizes="(max-width: 767px) 92vw, 54vw" width="1008" height="672" loading="lazy" decoding="async" alt="Calopsita na areia ao lado de um baú aberto, cheio de ouro."></div><h3>Caça ao tesouro</h3><p>Pegue a garrafa no mar, siga o mapa e cave no X. Quem estiver por perto também ganha.</p></li>
+    <li class="faz__g" data-reveal style="--i:1"><div class="quadro"><img src="img/faz-foto.webp" srcset="img/faz-foto-m.webp 760w, img/faz-foto.webp 1060w" sizes="(max-width: 767px) 92vw, 54vw" width="1060" height="710" loading="lazy" decoding="async" alt="Lagoa 04 vista de cima: ilha de areia com palmeiras, cactos e um arco de pedra na entrada da lagoa."></div><h3>Modo foto</h3><p>Solte a câmera, limpe a tela e guarde a vista. Esta é a Lagoa 04, a ilha mais nova do deserto.</p></li>
+    <li class="faz__g" data-reveal style="--i:0"><div class="quadro"><img src="img/faz-madeira.webp" srcset="img/faz-madeira-m.webp 760w, img/faz-madeira.webp 1090w" sizes="(max-width: 767px) 92vw, 54vw" width="1090" height="694" loading="lazy" decoding="async" alt="Calopsita com um machado na asa, ao lado de um trampolim, uma cerca e uma torre de vigia de madeira."></div><h3>Machado e madeira</h3><p>Faça a primeira tarefa do Pica-pau e ganhe o machado. Com a madeira você monta cerca, torre de vigia e um trampolim que lança o pássaro direto para o voo.</p></li>
+    <li class="faz__p" data-reveal style="--i:1"><div class="quadro"><img src="img/faz-peixe.webp" srcset="img/faz-peixe-m.webp 760w, img/faz-peixe.webp 820w" sizes="(max-width: 767px) 92vw, 54vw" width="820" height="680" loading="lazy" decoding="async" alt="Calopsita na areia levantando um peixe laranja e branco acima da cabeça."></div><h3>Peixe na mão</h3><p>Pegou um raro? Segure na asa e levante para todo mundo da sala ver.</p></li>
+  </ul>
 </section>
 
 <section class="passaros" id="passaros" aria-labelledby="pas-t">
@@ -88,13 +101,14 @@
   <div class="passaros__grade">
     <div class="passaros__texto">
       <h2 id="pas-t" data-reveal>Quem você vai ser?</h2>
-      <p data-reveal style="--i:1">Sete espécies e 19 plumagens, todas liberadas desde o primeiro voo.</p>
+      <p data-reveal style="--i:1">Sete espécies e 19 plumagens, todas liberadas desde o primeiro voo. Cada espécie voa do seu jeito.</p>
       <div class="especies" role="radiogroup" aria-label="Espécie"></div>
     </div>
     <div class="vitrine">
       <img class="vitrine__ave" src="img/ave-t1-calopsita.webp" width="420" height="520" alt="Calopsita clássica">
       <div class="vitrine__chao" aria-hidden="true"></div>
       <p class="vitrine__nome" aria-live="polite">Calopsita clássica</p>
+      <p class="vitrine__voo">Equilibrada: rápida em linha reta.</p>
       <div class="plumas" role="radiogroup" aria-label="Plumagem"></div>
     </div>
   </div>
@@ -163,6 +177,6 @@
     </ul>
   </div>
 </footer>
-<script type="module" src="site.js?v=676bb5ff"></script>
+<script type="module" src="site.js?v=5ed4acad"></script>
 </body>
 </html>
